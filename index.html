@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta class="discription" content="Todo List using HTML CSS javscript">
+  <title>ToDo List</title>
+</head>
+<style>
+  body {
+    font-family: sans-serif;
+    background: #f59f9f;
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.container {
+    background: rgb(228, 221, 221);
+    padding: 20px;
+    width: 400px;
+    border-radius: 10px;
+    
+}
+
+input {
+    width: 60%;
+    padding: 9px;
+}
+
+button {
+    padding: 9px;
+    cursor: pointer;
+    font-weight: bold;
+    background-color: #f59f9f;
+}
+
+li {
+    list-style: none;
+    padding: 8px;
+    margin-top: 10px;
+    background: #b6b1b1;
+    display: flex;
+    justify-content: space-between;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+</style>
+<body>
+
+    <div class="container">
+        <h1>Todo List</h1>
+
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Enter a task">
+            <button id="addBtn">Add</button>
+        </div>
+
+        <ul id="taskList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
